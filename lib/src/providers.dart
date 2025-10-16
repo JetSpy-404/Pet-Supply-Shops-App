@@ -6,10 +6,12 @@ import 'services/cart_service.dart';
 class AuthServiceProvider extends InheritedWidget {
   final AuthService auth;
 
-  const AuthServiceProvider({required this.auth, required Widget child, super.key}) : super(child: child);
+  const AuthServiceProvider(
+      {required this.auth, required super.child, super.key});
 
   static AuthService of(BuildContext context) {
-    final provider = context.dependOnInheritedWidgetOfExactType<AuthServiceProvider>();
+    final provider =
+        context.dependOnInheritedWidgetOfExactType<AuthServiceProvider>();
     return provider!.auth;
   }
 
@@ -20,10 +22,12 @@ class AuthServiceProvider extends InheritedWidget {
 class CartServiceProvider extends InheritedWidget {
   final CartService cart;
 
-  const CartServiceProvider({required this.cart, required Widget child, super.key}) : super(child: child);
+  const CartServiceProvider(
+      {required this.cart, required super.child, super.key});
 
   static CartService of(BuildContext context) {
-    final provider = context.dependOnInheritedWidgetOfExactType<CartServiceProvider>();
+    final provider =
+        context.dependOnInheritedWidgetOfExactType<CartServiceProvider>();
     return provider!.cart;
   }
 

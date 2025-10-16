@@ -8,11 +8,11 @@ class AdminDashboardScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: const Text('Admin Dashboard')),
       body: ListView(
-        children: [
-          ListTile(title: const Text('Products')),
-          ListTile(title: const Text('Orders')),
-          ListTile(title: const Text('Customers')),
-          ListTile(title: const Text('Loyalty Settings')),
+        children: const [
+          ListTile(title: Text('Products')),
+          ListTile(title: Text('Orders')),
+          ListTile(title: Text('Customers')),
+          ListTile(title: Text('Loyalty Settings')),
         ],
       ),
     );
